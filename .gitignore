@@ -1,0 +1,6 @@
+# Downloaded PDFs and run metadata are not tracked -- see README for why.
+papers/
+*.csv
+__pycache__/
+*.pyc
+.venv/
